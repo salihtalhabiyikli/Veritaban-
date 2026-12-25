@@ -1,0 +1,106 @@
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.exe.config
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.exe
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.pdb
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.AssemblyReference.cache
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.Form1.resources
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.Properties.Resources.resources
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.GenerateResource.cache
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.CoreCompileInputs.cache
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.exe
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.pdb
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.exe.config
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.exe
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.pdb
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.AssemblyReference.cache
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.Form1.resources
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.Properties.Resources.resources
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.GenerateResource.cache
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.CoreCompileInputs.cache
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.exe
+D:\GoogleDrive\VisualStudioProjects\Windows Forms\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.pdb
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.exe.config
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.exe
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\SQLClient_SqlServer.pdb
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Bcl.Cryptography.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Bcl.TimeProvider.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Buffers.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.IO.Pipelines.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Memory.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Numerics.Vectors.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Security.Cryptography.Pkcs.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Text.Encodings.Web.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Text.Json.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Threading.Channels.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Threading.RateLimiting.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Bcl.Cryptography.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Bcl.TimeProvider.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Buffers.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.IO.Pipelines.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Memory.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Numerics.Vectors.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Security.Cryptography.Pkcs.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Text.Encodings.Web.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Text.Json.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Threading.Channels.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Threading.RateLimiting.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.AssemblyReference.cache
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.Form1.resources
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.Properties.Resources.resources
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.GenerateResource.cache
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.csproj.CoreCompileInputs.cache
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClien.3E23B3D4.Up2Date
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.exe
+D:\Projeler\VisualStudioProjects\3-Veri Tabanı\1-SQLClient_SqlServer\obj\Debug\SQLClient_SqlServer.pdb
